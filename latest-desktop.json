@@ -1,11 +1,11 @@
 {
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "url":  "https://github.com/ttttdiva/PasswordManager/releases/download/desktop-v3.1.3/PasswordManager-3.1.3.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRFBHMHA5UWM0V2lhOTZ4OCs1L3BHOTBNdjBuYXhwdDFuRmZVN1d3NG9aWmxLVWRuYi9sRHZOOXAxa0hXTFRUVnQvZ2RyMXpKeDNXd2pIKzNla295bUQ3dlV2R0NId3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc3Mjc0ODUyCWZpbGU6UGFzc3dvcmRNYW5hZ2VyLTMuMS4zLmV4ZQpEUnluN3hBT2JpQkpMSE8ySlFPbXl2UkF3aFpXeXNmRGVqY0dCWWlTOGVUcGM2dys4Ykd3ZjBBMk9TR0Mrdklna29MWDA1VHlTNDF6eDZLejNsR1pDQT09Cg=="
-                                         }
-                  },
-    "pub_date":  "2026-04-27T16:27:32.9202669+09:00",
-    "version":  "3.1.3",
-    "notes":  "Password Manager desktop release v3.1.3"
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/ttttdiva/PasswordManager/releases/download/desktop-v3.1.4/PasswordManager-3.1.4.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRFBHMHA5UWM0V3ZaREFPdUFmRUg0K1NxWUJrNVZic0pvY2FwM3h1ak5xZnlkVmxqc3V4ZEJTYTlIM2krK1N3OEFnT09tWWJqaVFCcEFTV2l4eDJCS282NjBqM0l1bndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYxOTMyCWZpbGU6UGFzc3dvcmRNYW5hZ2VyLTMuMS40LmV4ZQpBTEZ5cG1YTG5VaUZCTGh0cUJBWVRDL0tSV0NuUzFPWWlHS1JUc0VDTGFFNHdieExJZXdNVFR4dUR3d0JkZmhPSWJYcEc0M1BQaUhjcXJuZHpxeWNDUT09Cg=="
+    }
+  },
+  "version": "3.1.4",
+  "pub_date": "2026-11-29T23:18:59.2363281+09:00",
+  "notes": "GitHub token DPAPI protection and random vault salt migration. Update mobile to 2.0.7 before unlocking a shared vault."
 }

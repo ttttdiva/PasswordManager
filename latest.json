@@ -1,8 +1,8 @@
 {
-    "mobile":  {
-                   "date":  "2026-12-17",
-                   "url":  "https://github.com/ttttdiva/PasswordManager/releases/download/v2.0.9/PasswordManager.apk",
-                   "version":  "2.0.9",
-                   "notes":  "Password Manager mobile release v2.0.9"
-               }
+  "mobile": {
+    "date": "2026-12-17",
+    "url": "https://github.com/ttttdiva/PasswordManager/releases/download/v3.0.0/PasswordManager.apk",
+    "notes": "Password Manager Android 3.0.0 • Kotlin / Compose と Rust 共通コアへ移行",
+    "version": "3.0.0"
+  }
 }
